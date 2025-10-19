@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "vanillamultiblockmachines",
+  "version": "${version}",
+
+  "name": "vanillamultiblockmachines",
+  "description": "A pseudo example of the use of Milkevs Multiblock Library, creating some basic multiblock structures which provide the same functionality as vanilla processing blocks",
+  "authors": [
+    "Milkev"
+  ],
+  "contact": {
+    "homepage": "",
+    "sources": "https://github.com/milkev/Vanilla-Multiblock-Machines"
+  },
+
+  "license": "CUSTOM LICENSE",
+  "icon": "assets/vanillamultiblockmachines/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.milkev.vanillamultiblockmachines.common.VanillaMultiblockMachines"
+    ]
+  },
+
+  "depends": {
+    "fabricloader": ">=0.14.8",
+    "fabric": "*",
+    "fabric-key-binding-api-v1": "*",
+    "minecraft": ">=1.21",
+    "milkevsmultiblocklibrary": ">=0.0.6"
+  },
+  "suggests": {
+  }
+}
